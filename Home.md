@@ -1,1 +1,28 @@
-Welcome to the GeoRank wiki!
+# GeoRank
+
+GeoRank is a web application designed for small business owners who need to understand and improve how AI assistants perceive and recommend their businesses.
+
+The platform analyzes a business's online presence and generates actionable recommendations to improve its visibility in AI-generated answers from assistants such as ChatGPT, Perplexity, and Gemini.
+
+Unlike traditional SEO tools focused on search engine rankings, GeoRank focuses on Generative Engine Optimization (GEO).
+
+## Wiki Navigation
+
+### Project Information
+
+- Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+- [Product Vision Board]
+
+### Deliverables
+
+- [Deliverable 1 - Project Definition and Software Requirements Specification](Deliverable-1---Project-Definition-and-Software-Requirements-Specification)
+
+### Project Management
+
+- [Weekly Meetings](Weekly-Meetings)
+- [Retrospectives](Retrospectives)
+- [Class Activities](Class-Activities)
+
+## Repository
+
+The source code, backlog, issues, documentation, and project progress are managed through GitHub.

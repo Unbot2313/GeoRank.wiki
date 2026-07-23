@@ -11,7 +11,8 @@ Unlike traditional SEO tools focused on search engine rankings, GeoRank focuses 
 ### Project Information
 
 - Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
-- [Product Vision Board]
+- [GeoRank_Product_Vision.docx](https://github.com/user-attachments/files/30315221/GeoRank_Product_Vision.docx)
+
 
 ### Deliverables
 

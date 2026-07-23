@@ -2,9 +2,9 @@
 
 | Name | University Email | GitHub Username | Role |
 |---|---|---|---|
-| Member 1 | email@eafit.edu.co | @username | Product / Development |
-| Member 2 | email@eafit.edu.co | @username | Development / Documentation |
-| Member 3 | email@eafit.edu.co | @username | Design / Testing |
+| Tomas Ramirez Galeano | tramirezg@eafit.edu.co | @unbot231 | Product / Development |
+| Miguel Angel Alzate Osorno | maalzateo1@eafit.edu.co | @alzate4664 | Development / Documentation |
+| Alessandro Soccol Mejia | asoccolm@eafit.edu.co | @AlessandroSoccol | Design / Testing |
 
 ## Team Responsibilities
 

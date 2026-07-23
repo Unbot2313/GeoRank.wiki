@@ -1,4 +1,4 @@
-# Requirementes especificacion using template
+# Requirements specification using template
 
 | ID | Requirement | Priority |
 |-----|-------------|----------|

@@ -2,7 +2,7 @@
 
 | Name | University Email | GitHub Username | Role |
 |---|---|---|---|
-| Tomas Ramirez Galeano | tramirezg@eafit.edu.co | @unbot231 | Product / Development |
+| Tomas Ramirez Galeano | tramirezg@eafit.edu.co | @unbot2313 | Product / Development |
 | Miguel Angel Alzate Osorno | maalzateo1@eafit.edu.co | @alzate4664 | Development / Documentation |
 | Alessandro Soccol Mejia | asoccolm@eafit.edu.co | @AlessandroSoccol | Design / Testing |
 

@@ -58,6 +58,20 @@ review results and access recommendations.
 
 ## 1.2 Product Functions
 
+GeoRank will provide the following main functions:
+
+- User registration and authentication.
+- User profile management.
+- Submission of a business website URL for analysis.
+- Analysis of the online presence of a business.
+- Generation of an AI visibility score.
+- Generation of a content readability and citability report.
+- Generation of prioritized recommendations.
+- Comparison against competitors.
+- Historical tracking of visibility scores.
+- Visualization of results through a responsive dashboard.
+- Export of analysis reports in PDF format.
+
 ## 1.3 User Characteristics
 
 ## 1.4 Limitations

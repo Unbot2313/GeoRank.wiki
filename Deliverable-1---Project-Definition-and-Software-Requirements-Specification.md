@@ -74,7 +74,38 @@ GeoRank will provide the following main functions:
 
 ## 1.3 User Characteristics
 
+The primary users of GeoRank are small business owners who have
+a website or online presence and want to improve how their businesses
+are perceived by AI assistants.
+
+Users are not expected to have advanced technical knowledge of SEO,
+Generative Engine Optimization, artificial intelligence, or software
+development.
+
+For this reason, the system must present analysis results using clear
+language and actionable recommendations that can be understood without
+specialized technical knowledge.
+
+Users are expected to have basic experience using web applications,
+including creating an account, logging in, entering information into
+forms and reviewing reports.
+
 ## 1.4 Limitations
+
+GeoRank is subject to the following limitations:
+
+- The platform requires an Internet connection.
+- The quality of an analysis depends on the availability and
+  accessibility of the website being analyzed.
+- External services or APIs used during analysis may affect system
+  availability.
+- Users must provide a valid and accessible website URL.
+- The system must protect authentication credentials and personal
+  information.
+- The platform is designed for modern web browsers.
+- Analysis results represent an evaluation of online visibility and
+  do not guarantee that an AI assistant will recommend a particular
+  business.
 
 
 # 2. Specific Requirements

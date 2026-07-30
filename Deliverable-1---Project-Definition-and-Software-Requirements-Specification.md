@@ -3,6 +3,58 @@
 # 1. Introduction
 
 ## 1.1 Product Perspective
+GeoRank is an independent web-based platform focused on Generative
+Engine Optimization (GEO). It allows small business owners to analyze
+how their businesses are perceived and potentially recommended by
+AI assistants.
+
+The system interacts with external web resources and AI-related
+services to analyze the online presence of a business.
+
+### System Interfaces
+
+GeoRank operates as an independent web application and may interact
+with external services required to perform website analysis and
+generate AI visibility information.
+
+### User Interfaces
+
+Users interact with GeoRank through a responsive web interface
+accessible from modern web browsers.
+
+The main interfaces include:
+
+- User registration
+- User login
+- Dashboard
+- Business website submission
+- Analysis results
+- AI visibility score
+- Recommendations
+- Competitor comparison
+- Report visualization
+
+### Hardware Interfaces
+
+GeoRank does not require specialized hardware. Users only require
+a device capable of accessing a modern web browser and an Internet
+connection.
+
+### Software Interfaces
+
+GeoRank may interact with external web services and APIs necessary
+for website analysis and AI visibility evaluation.
+
+### Communication Interfaces
+
+Communication between the client application and the server occurs
+through Internet protocols using HTTPS.
+
+### Operations
+
+The system is designed to operate as an online web application.
+Registered users can authenticate, submit a website for analysis,
+review results and access recommendations.
 
 ## 1.2 Product Functions
 

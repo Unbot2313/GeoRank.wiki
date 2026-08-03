@@ -117,7 +117,7 @@ GeoRank is subject to the following limitations:
 - **FR04: Generate an AI visibility score:** WHEN a website analysis is completed, THE SYSTEM SHALL generate an AI visibility score for the analyzed website.
 - **FR05: Generate a readability and citability report:** WHEN a website analysis is completed, THE SYSTEM SHALL generate a content readability and citability report for the analyzed website.
 - **FR06: Generate prioritized recommendations:** WHEN a website analysis is completed, THE SYSTEM SHALL generate a prioritized list of actionable recommendations based on the analysis results.
-- **FR07: Display an error when website analysis fails:** WHEN a website analysis is completed, THE SYSTEM SHALL generate a prioritized list of actionable recommendations based on the analysis results.
+- **FR07: Display an error when website analysis fails:** IF a website analysis fails, THEN the system SHALL display an error message indicating the reason the analysis could not be completed.
 - **FR08: Register a user account:** IF an unregistered user submits valid registration information, THEN the system SHALL create a user account.
 - **FR09: Authenticate a user with valid credentials:** IF a registered user submits valid credentials, THEN the system SHALL authenticate the user.
 - **FR10: Restrict dashboard access to authenticated users:** WHEN a user requests access to the dashboard, THE SYSTEM SHALL grant dashboard access only to authenticated users.
@@ -165,8 +165,33 @@ GeoRank is subject to the following limitations:
 
 ## 4.1 Sprint 1
 
+The Sprint 1 requirements are tracked as issues on the
+[GeoRank Backlog](https://github.com/users/Unbot2313/projects/6) board in GitHub
+Projects. Each issue corresponds to a requirement from section 2.
+
 ## 4.2 Weekly Meetings
+
+The full record of the team's weekly meetings is kept on the
+[Weekly Meetings](https://github.com/Unbot2313/GeoRank/wiki/Weekly-Meetings) page.
 
 ## 4.3 Retrospective
 
+### Continue Doing
+
+- Dividing the deliverable into sections and assigning each one to a team member.
+  The split worked well and gave us enough time to finish before the due date.
+- Holding the weekly meeting to review progress and agree on the next steps.
+
+### Start Doing
+
+- Reviewing the MoSCoW prioritisation of the requirements and defining the order in
+  which the Must requirements will be developed.
+
+### Stop Doing
+
+- Nothing identified in this sprint.
+
 ## 4.4 Class Activities
+
+No project development work was carried out during this week. The time assigned to
+the course was spent on a class activity rather than on the development of GeoRank.

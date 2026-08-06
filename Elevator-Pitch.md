@@ -1,2 +1,2 @@
-###2026-08-06: 
+### 2026-08-06: 
 Have you ever used artificial intelligence to find businesses near you? Today, only 2 out of every 10 results are for local businesses. We are GeoRank, an application that enhances search results with AI models. Using artificial intelligence, we help businesses identify the reasons why their websites aren't recommended. Unlike other similar tools, we don't just show data; we also provide a clear guide of actions to take to improve visibility. We'd love to schedule a brief meeting to show you how GeoRank can help more businesses get found by their future customers.

@@ -149,7 +149,7 @@ GeoRank is subject to the following limitations:
 
 ## 2.3 Logical Database Requirements
 - **PR01: Data generated for each user:** The system SHALL be able to store the username, password, company name, unique identifier (UID), email address and plan type of each user.
-- **PR02: Limitation of one analysis per day:** The system SHALL restrict each user to a maximum of one analysis per day
+- **PR02: Free plan daily analysis limit:** The system SHALL allow Free plan users to perform a maximum of 3 successful analyses per day. Failed analyses SHALL NOT consume the user's daily analysis limit.
 - **PR03: Enable features for users with a paid plan:** The system COULD be able to query the plan type associated with a user in order to display the list of available functions.
 - **PR04: Specialized recommendations for each company:** The system SHALL be able to link the industry sector of a company with the type of recommendations and strategies displayed in the analysis
 - **PR05: Restrictions on access to information for members not belonging to the company:** The system SHALL restrict access to a company's reports to users belonging to that company

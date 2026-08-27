@@ -5,6 +5,122 @@ questions. Newest meeting first.
 
 ---
 
+## Meeting 4 — Mentor session
+
+**Date:** 2026-08-17
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+Session held with the project mentors. The team presented GeoRank and explained
+the scope of the product and the current state of the development.
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Continued the development of the application |
+| What are you going to do this week? | Apply the feedback received from the mentors |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Worked on the assigned requirements |
+| What are you going to do this week? | Apply the feedback received from the mentors |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed and tested the application |
+| What are you going to do this week? | Apply the feedback received from the mentors |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Present the project and its current progress to the mentors.
+- Apply the clarifications and recommendations given by the mentors.
+
+---
+
+## Meeting 3
+
+**Date:** 2026-08-13
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Continued the development of the application |
+| What are you going to do this week? | Review the prioritisation of the requirements |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Updated the project documentation |
+| What are you going to do this week? | Continue with the assigned requirements |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed the deliverable and tested the application |
+| What are you going to do this week? | Continue testing the application |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Review the MoSCoW prioritisation of the requirements.
+- Define the development order of the remaining requirements.
+- Distribute the remaining requirements among the team members.
+
+---
+
+## Meeting 2
+
+**Date:** 2026-08-06
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Worked on the main functionality of the application |
+| What are you going to do this week? | Continue with the development of the application |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Worked on the deliverable |
+| What are you going to do this week? | Work on the presentation slides |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Worked on the deliverable |
+| What are you going to do this week? | Work on the presentation slides |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Define the elevator pitch of the project.
+- Distribute the presentation slides among the team members.
+- Review the progress of each member's development work.
+
+---
+
 ## Meeting 1
 
 **Date:** 2026-07-30

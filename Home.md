@@ -23,7 +23,6 @@ Unlike traditional SEO tools focused on search engine rankings, GeoRank focuses 
 ### Project Management
 
 - [Weekly Meetings](Weekly-Meetings)
-- [Retrospectives](Retrospectives)
 - [Class Activities](Class-Activities)
 
 ## Repository

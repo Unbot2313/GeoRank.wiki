@@ -3,7 +3,7 @@
 # 1 Architecture and data
 
 ## 1.1 Deployment diagram
-<img width="700" height="972" alt="DeploymentDiagram" src="https://github.com/user-attachments/assets/da249684-4cc6-4816-9560-e3eb5e51b9ec" />
+<img width="1000" height="383" alt="DeploymentDiagram" src="https://github.com/user-attachments/assets/2e5a9cb9-8c0a-4454-a680-6b8afa5e7a13" />
 
 ## 1.2 Component diagram
 

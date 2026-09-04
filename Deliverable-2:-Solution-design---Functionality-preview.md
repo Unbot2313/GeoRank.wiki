@@ -8,6 +8,7 @@
 ## 1.2 Component diagram
 
 ## 1.3 Data model
+<img width="1600" height="470" alt="WhatsApp Image 2026-09-02 at 2 04 39 PM" src="https://github.com/user-attachments/assets/5502d116-296d-4c08-a841-628d071e30e4" />
 
 # 2 Mockups
 

@@ -213,4 +213,7 @@ access to reports.
 | PR04 | Specialized recommendations for each company | Should | Sprint 2 | Done | Alessandro |
 | PR05 | Restrictions on access to information for members not belonging to the company | Should | Sprint 2 | Done | Tomas, Miguel, Alessandro |
 | PR06 | Preservation of all reports produced | Must | Sprint 1 | Done | Tomas |
-| Limit competitor registrations per user | Limit competitor registrations per user | Enhancement | Sprint 2 | Done | Tomas |
+
+All 39 requirements are Done. Beyond the specification, one technical issue
+was raised during code review and closed in Sprint 2: limiting the number of
+competitors a user can register (responsible: Tomas).

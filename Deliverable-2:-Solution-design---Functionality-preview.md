@@ -10,14 +10,22 @@ GeoRank runs as a single Django application on a Linux server. Client devices �
 desktop and mobile browsers — reach it over HTTP. The server itself talks over HTTP
 to two external endpoints: the customer website being analyzed, and the Gemini API.
 
-| Node | Technology |
-|---|---|
-| Client device | Any modern browser on Windows, macOS, Linux, Android or iOS |
-| GeoRank server | Linux, Python 3.12+, uv, git |
-| Application | Django 6.0.7 with the `analysis` and `accounts` apps |
-| Libraries | beautifulsoup4, requests, google-genai, python-dotenv, reportlab |
-| Database | SQLite 3 |
-| External services | Analyzed customer website, Gemini API |
+| Node | Technology | Version |
+|---|---|---|
+| Client device | Browser on Windows, macOS, Linux, Android or iOS | Any modern version |
+| GeoRank server | Linux | — |
+| | Python | 3.13.9 (requires 3.12 or higher) |
+| | uv | 0.9.11 |
+| | git | 2.43.0 |
+| Application | Django, with the `analysis` and `accounts` apps | 6.0.7 |
+| Libraries | beautifulsoup4 | 4.15.0 |
+| | requests | 2.34.2 |
+| | google-genai | 2.16.0 |
+| | python-dotenv | 1.2.2 |
+| | reportlab | 5.0.1 |
+| Database | SQLite | 3.50.4 |
+| External services | Analyzed customer website | — |
+| | Gemini API, model gemini-2.5-flash | — |
 
 ## 1.2 Component diagram
 

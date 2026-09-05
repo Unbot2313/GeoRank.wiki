@@ -166,45 +166,51 @@ page.
 Tracked on the [GeoRank Backlog](https://github.com/users/Unbot2313/projects/6)
 board, where each requirement is an issue with its status and responsible member.
 
+**Sprint 1** covers the requirements delivered in the first iteration: the analysis
+pipeline, the results views, authentication and the user profile. **Sprint 2** covers
+what was added for this delivery: competitor comparison, PDF export, email
+notifications, password recovery, sector-specific recommendations and company-level
+access to reports.
+
 | ID | Requirement | Priority | Sprint | Status | Responsible |
 |---|---|---|---|---|---|
-| FR01 | Display authentication error for invalid credentials | Must | Sprint 1 | Done | — |
-| FR02 | Display error for an invalid or unreachable URL | Must | Sprint 1 | Done | — |
-| FR03 | Accept a valid website URL for analysis | Must | — | Done | — |
-| FR04 | Generate an AI visibility score | Must | — | Done | — |
-| FR05 | Generate a readability and citability report | Must | — | Done | — |
-| FR06 | Generate prioritized recommendations | Must | — | Done | — |
-| FR07 | Display an error when website analysis fails | Must | — | Done | — |
-| FR08 | Register a user account | Must | — | Done | — |
-| FR09 | Authenticate a user with valid credentials | Must | — | Done | — |
-| FR10 | Restrict dashboard access to authenticated users | Must | — | Done | — |
-| FR11 | Compare visibility scores with competitors | Should | — | Done | Unbot2313 |
-| FR12 | Export an analysis report as PDF | Should | Sprint 2 | Done | Alzate4664 |
-| FR13 | Validate password strength during registration | Should | — | Done | — |
-| FR14 | Confirm successful completion of an analysis | Should | — | Done | — |
-| FR15 | Restrict analyses after reaching the free-plan limit | Should | — | Done | — |
-| FR16 | Store completed website analyses | Could | — | Done | — |
-| FR17 | Send an email notification when an analysis report is ready | Could | Sprint 2 | Done | Alzate4664 |
-| FR18 | Send a password recovery link | Could | Sprint 2 | Done | Alzate4664 |
-| FR19 | Update user profile information | Could | — | Done | — |
-| FR20 | End an authenticated user's session | Must | — | Done | — |
-| FR21 | Display previous website analyses | Could | — | Done | — |
-| FR22 | Display the details of a selected analysis | Must | — | Done | — |
-| FR23 | Display the AI visibility score | Must | — | Done | — |
-| FR24 | Display readability and citability results | Must | — | Done | — |
-| FR25 | Display prioritized recommendations | Must | — | Done | — |
-| FR26 | Register a competitor for comparison | Should | Sprint 2 | Done | Unbot2313 |
-| FR27 | Display historical AI visibility scores | Could | — | Done | — |
-| UR01 | Complete website submission efficiently | Must | — | Done | — |
-| UR02 | Present analysis results clearly | Must | — | Done | — |
-| UR03 | Access main functions from the dashboard | Should | — | Done | — |
-| UR04 | Provide understandable validation feedback | Must | — | Done | — |
-| UR05 | Support responsive use on common screen sizes | Should | — | Done | — |
-| UR06 | Achieve user satisfaction with core tasks | Should | — | Done | — |
-| PR01 | Data generated for each user | Must | — | Done | — |
-| PR02 | Limitation of three analysis per day | Should | — | Done | — |
-| PR03 | Enable features for users with a paid plan | Could | — | Done | — |
-| PR04 | Specialized recommendations for each company | Should | — | Done | AlessandroSoccol |
-| PR05 | Restrictions on access to information for members not belonging to the company | Should | Sprint 2 | Done | Unbot2313, Alzate4664, AlessandroSoccol |
-| PR06 | Preservation of all reports produced | Must | — | Done | — |
-| Limit competitor registrations per user | Limit competitor registrations per user | — | Sprint 2 | Done | Unbot2313 |
+| FR01 | Display authentication error for invalid credentials | Must | Sprint 1 | Done | Alessandro |
+| FR02 | Display error for an invalid or unreachable URL | Must | Sprint 1 | Done | Tomas |
+| FR03 | Accept a valid website URL for analysis | Must | Sprint 1 | Done | Tomas |
+| FR04 | Generate an AI visibility score | Must | Sprint 1 | Done | Tomas |
+| FR05 | Generate a readability and citability report | Must | Sprint 1 | Done | Tomas |
+| FR06 | Generate prioritized recommendations | Must | Sprint 1 | Done | Tomas |
+| FR07 | Display an error when website analysis fails | Must | Sprint 1 | Done | Tomas |
+| FR08 | Register a user account | Must | Sprint 1 | Done | Alessandro |
+| FR09 | Authenticate a user with valid credentials | Must | Sprint 1 | Done | Alessandro |
+| FR10 | Restrict dashboard access to authenticated users | Must | Sprint 1 | Done | Alessandro |
+| FR11 | Compare visibility scores with competitors | Should | Sprint 2 | Done | Tomas |
+| FR12 | Export an analysis report as PDF | Should | Sprint 2 | Done | Miguel |
+| FR13 | Validate password strength during registration | Should | Sprint 1 | Done | Alessandro |
+| FR14 | Confirm successful completion of an analysis | Should | Sprint 1 | Done | Tomas |
+| FR15 | Restrict analyses after reaching the free-plan limit | Should | Sprint 1 | Done | Alessandro |
+| FR16 | Store completed website analyses | Could | Sprint 1 | Done | Tomas |
+| FR17 | Send an email notification when an analysis report is ready | Could | Sprint 2 | Done | Miguel |
+| FR18 | Send a password recovery link | Could | Sprint 2 | Done | Miguel |
+| FR19 | Update user profile information | Could | Sprint 1 | Done | Miguel |
+| FR20 | End an authenticated user's session | Must | Sprint 1 | Done | Alessandro |
+| FR21 | Display previous website analyses | Could | Sprint 1 | Done | Tomas |
+| FR22 | Display the details of a selected analysis | Must | Sprint 1 | Done | Tomas |
+| FR23 | Display the AI visibility score | Must | Sprint 1 | Done | Tomas |
+| FR24 | Display readability and citability results | Must | Sprint 1 | Done | Tomas |
+| FR25 | Display prioritized recommendations | Must | Sprint 1 | Done | Tomas |
+| FR26 | Register a competitor for comparison | Should | Sprint 2 | Done | Tomas |
+| FR27 | Display historical AI visibility scores | Could | Sprint 1 | Done | Miguel |
+| UR01 | Complete website submission efficiently | Must | Sprint 1 | Done | Alessandro |
+| UR02 | Present analysis results clearly | Must | Sprint 1 | Done | Alessandro |
+| UR03 | Access main functions from the dashboard | Should | Sprint 1 | Done | Alessandro |
+| UR04 | Provide understandable validation feedback | Must | Sprint 1 | Done | Alessandro |
+| UR05 | Support responsive use on common screen sizes | Should | Sprint 1 | Done | Alessandro |
+| UR06 | Achieve user satisfaction with core tasks | Should | Sprint 1 | Done | Alessandro |
+| PR01 | Data generated for each user | Must | Sprint 1 | Done | Alessandro |
+| PR02 | Limitation of three analysis per day | Should | Sprint 1 | Done | Alessandro |
+| PR03 | Enable features for users with a paid plan | Could | Sprint 1 | Done | Alessandro |
+| PR04 | Specialized recommendations for each company | Should | Sprint 2 | Done | Alessandro |
+| PR05 | Restrictions on access to information for members not belonging to the company | Should | Sprint 2 | Done | Tomas, Miguel, Alessandro |
+| PR06 | Preservation of all reports produced | Must | Sprint 1 | Done | Tomas |
+| Limit competitor registrations per user | Limit competitor registrations per user | Enhancement | Sprint 2 | Done | Tomas |

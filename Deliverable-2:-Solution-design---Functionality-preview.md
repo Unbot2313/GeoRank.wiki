@@ -119,7 +119,15 @@ command for each step.
 
 # 4 Video
 
-_Link pending._
+https://youtu.be/h0xocG9W8YQ
+
+| Section | From |
+|---|---|
+| Pitch | 0:00 |
+| Requirements addressed in this delivery | 1:05 |
+| Evidence of the implemented functionality | 2:33 |
+
+Length: 4:25. All team members appear in the video.
 
 # 5 Project management
 

@@ -5,6 +5,49 @@ questions. Newest meeting first.
 
 ---
 
+## Meeting 5 — Mentor session
+
+**Date:** 2026-09-01
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+Session held with the project monitors. The team discussed the limitations of the
+project, the definition of the target users, and a configuration issue found in the
+code.
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Developed the competitor registration and comparison |
+| What are you going to do this week? | Apply the points raised by the monitors |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed the requirements assigned for this sprint |
+| What are you going to do this week? | Continue with the assigned requirements |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reorganised the applications and worked on the sector recommendations |
+| What are you going to do this week? | Continue with the assigned requirements |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Discuss with the monitors what the team considers to be the limitations of the project.
+- Define who the target users of GeoRank are, and who they are not.
+- Fix a configuration value that was exposed in the code instead of being read from
+  the environment.
+
+---
+
 ## Meeting 4 — Mentor session
 
 **Date:** 2026-08-17

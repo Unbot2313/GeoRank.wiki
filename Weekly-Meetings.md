@@ -4,8 +4,32 @@ Record of the team's weekly meetings. Each member answers the same three
 questions. Newest meeting first.
 
 ---
+## Retrospective - Sprint 2
+### Context
+* Completed the pending requirements carried over from Sprint 1
+* Split functionality across separate applications/modules
+* Proposed several ideas for future app updates
 
-## Meeting 5 — Mentor session
+### Went Well
+
+* All planned updates were implemented successfully with no major issues
+* All pending issues for the sprint were closed
+* Feature split across applications improved modularity
+
+### Didn't Go Well / Gaps
+
+* No backlog items were created for features planned for upcoming sprints
+* Security considerations were not defined with enough specificity
+* Commit conventions were not consistent across the team
+
+### Action Items
+
+* Log all discussed feature ideas and new requirements into the backlog as they come up, not after the fact
+* Define specific security requirements/factors for upcoming sprints (auth, data validation, access control, etc.)
+* Agree on and document a unified commit message convention (e.g., Conventional Commits) for the team to follow
+---
+
+## Meeting 6 — Mentor session
 
 **Date:** 2026-09-01
 **Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
@@ -46,6 +70,40 @@ code.
 - Fix a configuration value that was exposed in the code instead of being read from
   the environment.
 
+---
+## Meeting 5
+**Date:** 2026-08-24
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Propose and independently develop new features for the application |
+| What are you going to do this week? | Continue testing and developing the features |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Apply the requirements suggested by the monitors |
+| What are you going to do this week? | Finish developing the remaining requirements in the backlog |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Perform the separation of the project into different applications |
+| What are you going to do this week? | Working on the wiki and conducting driving tests |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Present the project and its current progress to the mentors in the next meeting.
+- Complete the outstanding requirements.
 ---
 
 ## Meeting 4 — Mentor session

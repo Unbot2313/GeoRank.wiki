@@ -15,6 +15,7 @@
 | <span style="background-color:#0E1A19; color:white; padding:4px;">Dark Green</span> | `#0E1A19` | White |
 | <span style="background-color:#070F0F; color:white; padding:4px;">Very Dark Green</span> | `#070F0F` | White |
 
+# Integrated Visual Identity
 The decision behind the colors and identity we have chosen for the project is inspired by the sense of unity and familiarity we seek to offer our suppliers, so that they understand that our purpose is to help them grow. We also aim to implement more neutral colors to allow for easy understanding of the instructions on our website.
 
 

@@ -29,6 +29,122 @@ questions. Newest meeting first.
 * Agree on and document a unified commit message convention (e.g., Conventional Commits) for the team to follow
 ---
 
+## Meeting 9
+
+**Date:** 2026-09-24
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Went over the ideas left from the Sprint 2 retrospective and turned them into candidate requirements for Sprint 3 |
+| What are you going to do this week? | Review the pull requests of the new requirements and support the definition of the visual identity |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed the templates and styles of the application to find inconsistencies between the views |
+| What are you going to do this week? | Define shared design tokens so that all the views use the same colors and spacing |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Wrote the new requirements for Sprint 3 and registered them as issues in the backlog |
+| What are you going to do this week? | Work on FR28, FR29 and FR30, and start the usability principles page |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Add FR28, FR29, FR30 and UR07 to the backlog as the scope of Sprint 3.
+- Move the report creation out of `analysis` into its own application (FR30).
+- Define the visual identity of GeoRank — logo, slogan and color palette — and apply
+  it through shared styles.
+
+---
+
+## Meeting 8
+
+**Date:** 2026-09-17
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Went over the Sprint 2 retrospective with the team and reviewed the state of the code after the delivery |
+| What are you going to do this week? | List improvement ideas and candidate requirements for the next sprint |
+| Are there any obstacles? | Less time available because of other courses |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Went over the email and PDF features delivered in Sprint 2 to look for possible improvements |
+| What are you going to do this week? | Review how consistent the styles are across the views |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Wrote the Sprint 2 retrospective on the wiki |
+| What are you going to do this week? | Draft the new requirements for the next sprint |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- No new development this week; the time is used to plan Sprint 3.
+- Each member brings proposals for new requirements to the next meeting.
+- Keep following Conventional Commits, as agreed in the retrospective.
+
+---
+
+## Meeting 7
+
+**Date:** 2026-09-10
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Moved the settings to environment variables, generated `requirements.txt` from the lockfile and completed the Deliverable 2 page |
+| What are you going to do this week? | Go over the retrospective action items with the team |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Finished and merged the PDF export, the analysis email notification, the password recovery and the company-level access to reports |
+| What are you going to do this week? | Go over the delivered features to look for possible improvements |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Worked on the Deliverable 2 page and added `requirements.txt` |
+| What are you going to do this week? | Write the Sprint 2 retrospective on the wiki |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Close Sprint 2 with all 39 requirements Done.
+- Hold the Sprint 2 retrospective and record it on this page.
+- Log new feature ideas in the backlog as they come up, and agree on a single commit
+  message convention for the team.
+
+---
+
 ## Meeting 6 — Mentor session
 
 **Date:** 2026-09-01

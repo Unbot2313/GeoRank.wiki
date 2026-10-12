@@ -1,5 +1,5 @@
 # Logo 
-<img width="3000" height="690" alt="georank-logo-dark" src="https://github.com/user-attachments/assets/f319e6a9-326c-466a-9a83-c9856385b929" />
+<img width="3000" alt="georank-logo-dark" src="https://github.com/user-attachments/assets/f319e6a9-326c-466a-9a83-c9856385b929" />
 
 # Slogan
 

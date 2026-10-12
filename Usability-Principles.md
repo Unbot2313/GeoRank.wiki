@@ -1,6 +1,7 @@
 # Logo 
 
-https://file+.vscode-resource.vscode-cdn.net/c%3A/Users/alsoc/OneDrive%20-%20Universidad%20EAFIT/Semestre%205/Proyecto%20Integrador/GeoRank/static/brand/georank-logo-dark.svg?version%3D1791839809834
+
+<img width="300" height="69" alt="georank-logo-dark" src="https://github.com/user-attachments/assets/f319e6a9-326c-466a-9a83-c9856385b929" />
 
 # Slogan
 

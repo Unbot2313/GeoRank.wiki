@@ -30,11 +30,11 @@ The decision behind the colors and identity we have chosen for the project is in
 
 
 ## 2.5 Screenshots 
-<img height="876" alt="Screenshot 2026-10-12 162135" src="https://github.com/user-attachments/assets/a028279b-5445-43c2-9e55-e8b303511405" />
+<img height="250" alt="Screenshot 2026-10-12 162135" src="https://github.com/user-attachments/assets/a028279b-5445-43c2-9e55-e8b303511405" />
 
-<img height="871" alt="Screenshot 2026-10-12 162201" src="https://github.com/user-attachments/assets/6f2d9a65-00ef-4193-9f9d-073c2c9fa0ca" />
+<img height="250" alt="Screenshot 2026-10-12 162201" src="https://github.com/user-attachments/assets/6f2d9a65-00ef-4193-9f9d-073c2c9fa0ca" />
 
-<img height="885" alt="Screenshot 2026-10-12 162526" src="https://github.com/user-attachments/assets/da526775-f976-4179-82a4-eb7e5979e6bf" />
+<img height="250" alt="Screenshot 2026-10-12 162526" src="https://github.com/user-attachments/assets/da526775-f976-4179-82a4-eb7e5979e6bf" />
 
 # 3 Repository
 

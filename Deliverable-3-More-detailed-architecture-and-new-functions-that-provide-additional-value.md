@@ -112,11 +112,29 @@ Length: . All team members and a manager appear in the video.
 # 5 Project Management
 
 ## 5.1 Backlog
-[(Backlog)](https://github.com/users/Unbot2313/projects/6)
+Each of the tasks completed for this project is properly marked, categorized, and assigned. 
+This can be verified within the following link [Backlog](https://github.com/users/Unbot2313/projects/6)
+
 ## 5.2 Weekly Meetings
 Recorded on the [Weekly Meetings](https://github.com/Unbot2313/GeoRank/wiki/Weekly-Meetings)
 page. Each member answers what they did last week, what they will do this week, and
 whether there are any obstacles.
-## 5.3 Retrospective
 
-# 6 Sprint Review
+## 5.3 Retrospective
+### What should we continue doing
+
+- Splitting the requirements between members and working each one on its own branch
+  with a pull request, which keeps `main` always working.
+- Holding the weekly meeting, including the sessions with the monitors.
+
+### What should we start doing
+
+- Recording the weekly meetings right after they happen, instead of writing several
+  of them at once later.
+- Inform the project managers about the changes made and the inclusion of new features.
+
+### What should we stop doing
+
+- Hardcoding configuration values in the code. A configuration value was found
+  exposed in the repository and had to be moved to environment variables.
+- Uncoordinate the ways of making commits in the project.

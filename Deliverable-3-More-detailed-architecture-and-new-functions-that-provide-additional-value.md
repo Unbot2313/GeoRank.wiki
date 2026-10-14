@@ -8,6 +8,19 @@
 ## 1.2 Component diagram
 
 ## 1.3 Data model
+<img width="1000" alt="GeoRank data model" src="https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/data-model.png" />
+
+Seven tables. `analysis_analysis` carries two foreign keys: `user_id` says who owns the run, and `competitor_id` — which is nullable — distinguishes the user's own sites from competitor sites. `accounts_company` groups users so that members of the same company can see each other's reports.
+
+| Relationship | Cardinality | Note |
+|:---:|:---:|---|
+| `userprofile` → `auth_user` | 1:1 | One profile per user, created on registration |
+| `userprofile` → `company` | N:1 | Nullable, ON DELETE SET NULL. Members of a company share reports |
+| `competitor` → `auth_user` | N:1 | Unique on (user, url), max 10 per user |
+| `analysis` → `auth_user` | N:1 | Owner of the analysis |
+| `analysis` → `competitor` | N:1 | Null for own sites, set for competitor sites |
+| `score` → `analysis` | 1:1 | Visibility, readability and citability |
+| `recommendation` → `analysis` | N:1 | Priority 1-3 and category |
 
 # 2 Corporate Image
 ## 2.1 Logo 

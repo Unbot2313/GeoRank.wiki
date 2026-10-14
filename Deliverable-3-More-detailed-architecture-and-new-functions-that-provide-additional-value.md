@@ -112,7 +112,7 @@ Length: . All team members and a manager appear in the video.
 # 5 Project Management
 
 ## 5.1 Backlog
-[Backlog](Backlog)
+[(Backlog)](https://github.com/users/Unbot2313/projects/6)
 ## 5.2 Weekly Meetings
 Recorded on the [Weekly Meetings](https://github.com/Unbot2313/GeoRank/wiki/Weekly-Meetings)
 page. Each member answers what they did last week, what they will do this week, and

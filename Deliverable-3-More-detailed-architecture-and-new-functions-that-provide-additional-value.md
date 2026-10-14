@@ -79,15 +79,44 @@ The decision behind the colors and identity we have chosen for the project is in
 <img height="250" alt="Screenshot 2026-10-12 162526" src="https://github.com/user-attachments/assets/da526775-f976-4179-82a4-eb7e5979e6bf" />
 
 # 3 Repository
+**Repository:** https://github.com/Unbot2313/GeoRank
+
+All three team members have commits in the repository, and every commit message
+follows the Conventional Commits format (`feat:`, `fix:`, `chore:`, `docs:`)
+describing the change it introduces.
+
+| Member | GitHub |
+|---|---|
+| Tomas Ramirez Galeano | [@unbot2313](https://github.com/unbot2313) |
+| Miguel Angel Alzate Osorno | [@alzate4664](https://github.com/alzate4664) |
+| Alessandro Soccol Mejia | [@AlessandroSoccol](https://github.com/AlessandroSoccol) |
+
+**requirements.txt** — lists the 34 pinned packages required to run the project. It
+is generated from the lockfile, so the versions match the ones the team develops
+with.
+
+**README** — contains the instructions to run the project: prerequisites,
+cloning, installing dependencies, setting the environment variables, applying
+migrations, creating a superuser and starting the development server, with the
+command for each step.
 
 # 4 Video
+
+| Section | From |
+|---|---|
+| Pitch |  |
+| Requirements addressed in this delivery |  |
+| Evidence of the implemented functionality |  |
+Length: . All team members and a manager appear in the video.
 
 # 5 Project Management
 
 ## 5.1 Backlog
-
+[Backlog](Backlog)
 ## 5.2 Weekly Meetings
-
+Recorded on the [Weekly Meetings](https://github.com/Unbot2313/GeoRank/wiki/Weekly-Meetings)
+page. Each member answers what they did last week, what they will do this week, and
+whether there are any obstacles.
 ## 5.3 Retrospective
 
 # 6 Sprint Review

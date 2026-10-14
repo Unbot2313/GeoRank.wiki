@@ -29,6 +29,7 @@ The changes made to this diagram compared to the previous version were the addit
 | Database | SQLite | 3.50.4 |
 | External services | Analyzed customer website | — |
 | | Gemini API, model gemini-2.5-flash | — |
+| | n8n (webhook workflows): analysis-ready report email and password reset email | — |
 
 
 

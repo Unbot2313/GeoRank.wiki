@@ -35,6 +35,26 @@ The changes made to this diagram compared to the previous version were the addit
 
 ## 1.2 Component diagram
 
+<img width="1573" height="1261" alt="GeoRank_Diagrama_Componentes_Actualizado drawio" src="https://github.com/user-attachments/assets/17b9a81c-3bc4-48de-8ecc-2805963b1b37" />
+
+### Component Diagram — Updated Version
+
+The GeoRank component diagram was updated to reflect the current system architecture.
+
+The previous version contained two components: **analysis** and **accounts**. The updated version includes four components: **analysis**, **accounts**, **reports**, and **notifications**.
+
+The main changes are:
+
+- **Reports:** Introduced as a separate component responsible for generating and exporting PDF reports.
+- **Notifications:** Introduced as a separate component that integrates notification delivery through n8n.
+- **Analysis:** Continues to handle website analysis, AI visibility scores, recommendations, analysis history, competitor registration, and comparisons.
+- **Accounts:** Manages registration, authentication, user profiles, password recovery, subscription information, and companies.
+- **Dependencies:** Updated to represent the interactions between authentication, analysis, PDF generation, and notifications.
+
+The diagram uses UML component notation, including component symbols, provided interfaces, and dashed dependency arrows.
+
+These changes reflect the application's current implementation and improve the representation of its modular architecture.
+
 ## 1.3 Data model
 <img width="1000" alt="GeoRank data model" src="https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/data-model.png" />
 

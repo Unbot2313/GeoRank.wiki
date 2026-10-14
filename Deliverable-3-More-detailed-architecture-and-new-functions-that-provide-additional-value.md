@@ -2,7 +2,8 @@
 
 # 1 Architecture and data
 ## 1.1 Deployment diagram
-<img width="1000" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/a327500f-1e9a-4080-a322-9a07646b97f5" />
+<img width="2532" height="972" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/8a592465-c70c-4206-902f-a50c2b1bb546" />
+
 
 
 ## 1.2 Component diagram

@@ -5,6 +5,31 @@
 
 <img width="1000" alt="Untitled Diagram drawio(2)" src="https://github.com/user-attachments/assets/e6e81f8b-10b8-4442-8e84-6ea5b7431c7c" />
 
+GeoRank runs as a single Django application on a Linux server. Client devices —
+desktop and mobile browsers — reach it over HTTP. The server itself talks over HTTP
+to two external endpoints: the customer website being analyzed, and the Gemini API. 
+GeoRank also uses an n8n workflow for sending automated emails, which connects from an external device.
+
+The changes made to this diagram compared to the previous version were the addition of the "reports" and "notifications" applications proposed and developed for this version. The corresponding libraries were also added after the program update and included in the requirements.txt file. Finally, the external device responsible for running the workflow was added.
+
+| Node | Technology | Version |
+|---|---|---|
+| Client device | Browser on Windows, macOS, Linux, Android or iOS | Any modern version |
+| GeoRank server | Linux | — |
+| | Python | 3.13.9 (requires 3.12 or higher) |
+| | uv | 0.9.11 |
+| | git | 2.43.0 |
+| Application | Django, with the `analysis` and `accounts` apps | 6.0.7 |
+| Libraries | beautifulsoup4 | 4.15.0 |
+| | requests | 2.34.2 |
+| | google-genai | 2.16.0 |
+| | python-dotenv | 1.2.2 |
+| | reportlab | 5.0.1 |
+| | pillow | 12.3.0 |
+| Database | SQLite | 3.50.4 |
+| External services | Analyzed customer website | — |
+| | Gemini API, model gemini-2.5-flash | — |
+
 
 
 ## 1.2 Component diagram

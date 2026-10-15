@@ -122,7 +122,7 @@ command for each step.
 
 # 4 Video
 
-https://eafit-my.sharepoint.com/:v:/g/personal/maalzateo1_eafit_edu_co/IQAjEG2GD_ZfQ6h7QS5-4ywXAcNPJldAwolwm7jjmj4RtPM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tEJTSS
+https://youtu.be/SPCAzEXUa6g
 
 # 5 Project Management
 

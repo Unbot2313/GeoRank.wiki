@@ -4,6 +4,125 @@ Record of the team's weekly meetings. Each member answers the same three
 questions. Newest meeting first.
 
 ---
+## Meeting 12
+
+**Date:** 2026-10-15
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Updated the data model diagram and documented the table relationships in Deliverable 3 |
+| What are you going to do this week? | Start FR31, the integration of different AI providers into the analysis, and help record the video |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Updated the component diagram with the new `reports` and `notifications` applications |
+| What are you going to do this week? | Review the architecture section of Deliverable 3 and prepare the architecture part of the video |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Finished FR29, sending the analysis report by email through n8n, and wrote most of Deliverable 3 |
+| What are you going to do this week? | Work on FR32, the not found page, and update the README and the usability principles page |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Close the documentation of Deliverable 3 before the Sprint Review.
+- Record the video with the pitch, the requirements of this sprint and the demo of the new features.
+- Add FR31 (integration of different AIs) and FR32 (not found page) to the backlog for the next sprint.
+
+---
+
+## Meeting 11
+
+**Date:** 2026-10-08
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+Progress review and planning session. The team went over the state of Sprint 3 —
+what was already merged and what was still pending — and agreed on how to continue
+with the remaining requirements and Deliverable 3.
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Tested the visual identity and the loading states in the application after they were merged |
+| What are you going to do this week? | Update the data model section of Deliverable 3 |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Checked that every view uses the shared design tokens after the switch to the dark theme |
+| What are you going to do this week? | Update the component diagram for Deliverable 3 |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed the n8n integration used for the password recovery emails |
+| What are you going to do this week? | Finish FR29, the analysis notification email, and continue the Deliverable 3 page |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Summary of the sprint so far: FR28, FR30 and UR08 are done and merged; FR29 and UR07 are still pending.
+- Split the sections of Deliverable 3: architecture and data between Tomas and Miguel, corporate
+  image, repository and project management with Alessandro.
+- Finish the pending requirements before starting new features.
+
+---
+
+## Meeting 10
+
+**Date:** 2026-10-01
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Designed the GeoRank logo, applied the dark theme and redesigned the topbar and footer |
+| What are you going to do this week? | Add a loading state while a website is being analyzed (UR08) |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Defined the shared design tokens so that all the views use the same colors and spacing |
+| What are you going to do this week? | Review the views after the visual identity changes |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Moved the report creation into the `reports` application (FR30) and sent the password recovery email through n8n (FR28) |
+| What are you going to do this week? | Work on FR29 and start the Deliverable 3 page in the wiki |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Apply the visual identity — logo, color palette and dark theme — to all the views.
+- Register UR08 in the backlog: show the user that the analysis is running.
+- Start the Deliverable 3 page in the wiki.
+
+---
+
 ## Retrospective - Sprint 2
 ### Context
 * Completed the pending requirements carried over from Sprint 1

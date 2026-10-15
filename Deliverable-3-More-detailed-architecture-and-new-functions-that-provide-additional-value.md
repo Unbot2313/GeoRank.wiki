@@ -35,7 +35,7 @@ The changes made to this diagram compared to the previous version were the addit
 
 ## 1.2 Component diagram
 
-<img width="1573" height="1261" alt="GeoRank_Diagrama_Componentes_Actualizado drawio" src="https://github.com/user-attachments/assets/17b9a81c-3bc4-48de-8ecc-2805963b1b37" />
+<img width="1000" alt="GeoRank_Diagrama_Componentes_Actualizado drawio" src="https://github.com/user-attachments/assets/17b9a81c-3bc4-48de-8ecc-2805963b1b37" />
 
 ### Component Diagram — Updated Version
 

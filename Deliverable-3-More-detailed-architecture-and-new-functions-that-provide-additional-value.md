@@ -122,12 +122,7 @@ command for each step.
 
 # 4 Video
 
-| Section | From |
-|---|---|
-| Pitch |  |
-| Requirements addressed in this delivery |  |
-| Evidence of the implemented functionality |  |
-Length: . All team members and a manager appear in the video.
+https://eafit-my.sharepoint.com/:v:/g/personal/maalzateo1_eafit_edu_co/IQAjEG2GD_ZfQ6h7QS5-4ywXAcNPJldAwolwm7jjmj4RtPM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tEJTSS
 
 # 5 Project Management
 

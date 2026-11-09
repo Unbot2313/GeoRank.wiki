@@ -21,7 +21,7 @@ Unlike traditional SEO tools focused on search engine rankings, GeoRank focuses 
 - [Deliverable 1 - Project Definition and Software Requirements Specification](Deliverable-1---Project-Definition-and-Software-Requirements-Specification)
 - [Deliverable 2 - Solution design + Functionality preview](Deliverable-2-Solution-design-+-Functionality-preview)
 - [Deliverable 3 - More detailed architecture and new functions that provide additional value](Deliverable-3-More-detailed-architecture-and-new-functions-that-provide-additional-value) 
-- [Deliverable 4 PMV Documentation](Deliverable-4-PMV-Documentation)
+- [Deliverable 4 - PMV Documentation](Deliverable-4-PMV-+-Documentation)
  
 ### Project Management
 

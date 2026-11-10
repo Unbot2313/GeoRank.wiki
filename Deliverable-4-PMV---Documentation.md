@@ -7,6 +7,55 @@
 ## 1.2. Data Analytics Requirement Validation
 
 ## 1.3. Project Requirements
+| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
+|---|---|---|---|---|
+| FR01 | Display authentication error for invalid credentials | Yes | Sprint 1 | Alessandro |
+| FR02 | Display error for an invalid or unreachable URL | Yes | Sprint 1 | Tomás |
+| FR03 | Accept a valid website URL for analysis | Yes | Sprint 1 | Tomás |
+| FR04 | Generate an AI visibility score | Yes | Sprint 1 | Tomás |
+| FR05 | Generate a readability and citability report | Yes | Sprint 1 | Tomás |
+| FR06 | Generate prioritized recommendations | Yes | Sprint 1 | Tomás |
+| FR07 | Display an error when website analysis fails | Yes | Sprint 1 | Tomás |
+| FR08 | Register a user account | Yes | Sprint 1 | Alessandro |
+| FR09 | Authenticate a user with valid credentials | Yes | Sprint 1 | Alessandro |
+| FR10 | Restrict dashboard access to authenticated users | Yes | Sprint 1 | Alessandro |
+| FR11 | Compare visibility scores with competitors | Yes | Sprint 2 | Tomás |
+| FR12 | Export an analysis report as PDF | Yes | Sprint 2 | Miguel |
+| FR13 | Validate password strength during registration | Yes | Sprint 1 | Alessandro |
+| FR14 | Confirm successful completion of an analysis | Yes | Sprint 1 | Tomás |
+| FR15 | Restrict analyses after reaching the free-plan limit | Yes | Sprint 1 | Alessandro |
+| FR16 | Store completed website analyses | Yes | Sprint 1 | Tomás |
+| FR17 | Send an email notification when an analysis report is ready | Yes | Sprint 2 | Miguel |
+| FR18 | Send a password recovery link | Yes | Sprint 2 | Miguel |
+| FR19 | Update user profile information | Yes | Sprint 1 | Miguel |
+| FR20 | End an authenticated user's session | Yes | Sprint 1 | Alessandro |
+| FR21 | Display previous website analyses | Yes | Sprint 1 | Tomás |
+| FR22 | Display the details of a selected analysis | Yes | Sprint 1 | Tomás |
+| FR23 | Display the AI visibility score | Yes | Sprint 1 | Tomás |
+| FR24 | Display readability and citability results | Yes | Sprint 1 | Tomás |
+| FR25 | Display prioritized recommendations | Yes | Sprint 1 | Tomás |
+| FR26 | Register a competitor for comparison | Yes | Sprint 2 | Tomás |
+| FR27 | Display historical AI visibility scores | Yes | Sprint 1 | Miguel |
+| FR28 | Sending a recovery message to the indicated email address | Yes | Sprint 3 | Alessandro |
+| FR29 | Sending analysis notification via email | Yes | Sprint 3 | Alessandro |
+| FR30 | Creation of a reporting application | Yes | Sprint 3 | Alessandro |
+| FR31 | Integration of different AIs | Yes | Sprint 4 | Alessandro, Miguel, Tomás |
+| FR32 | Add a not found page | Yes | Sprint 4 | Alessandro, Miguel, Tomás |
+| PR01 | Data generated for each user | Yes | Sprint 1 | Alessandro |
+| PR02 | Limitation of three analysis per day | Yes | Sprint 1 | Alessandro |
+| PR03 | Enable features for users with a paid plan | Yes | Sprint 1 | Alessandro |
+| PR04 | Specialized recommendations for each company | Yes | Sprint 2 | Alessandro |
+| PR05 | Restrictions on access to information for members not belonging to the company | Yes | Sprint 2 | Alessandro, Miguel, Tomás |
+| PR06 | Preservation of all reports produced | Yes | Sprint 1 | Tomás |
+| UR01 | Complete website submission efficiently | Yes | Sprint 1 | Alessandro |
+| UR02 | Present analysis results clearly | Yes | Sprint 1 | Alessandro |
+| UR03 | Access main functions from the dashboard | Yes | Sprint 1 | Alessandro |
+| UR04 | Provide understandable validation feedback | Yes | Sprint 1 | Alessandro |
+| UR05 | Support responsive use on common screen sizes | Yes | Sprint 1 | Alessandro |
+| UR06 | Achieve user satisfaction with core tasks | Yes | Sprint 1 | Alessandro |
+| UR07 | Provide the necessary information to complete and understand the information on the page | Yes | Sprint 4 | Not assigned |
+| UR08 | Show progress while a website is being analyzed | Yes | Sprint 3 | Tomás |
+| — (Issue #74) | Limit competitor registrations per user | Yes | Sprint 2 | Tomás |
 
 ## 1.4. Deployment Validation
 
@@ -84,12 +133,35 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 
 * Integrating the premium plan into the website so that the option is finally accessible and generates revenue.
 
-# 7. Project Management
+# 7 Project Management
 
-## 7.1. Backlog
+## 7.1 Backlog
+Each of the tasks completed for this project is properly marked, categorized, and assigned. 
+This can be verified within the following link [Backlog](https://github.com/users/Unbot2313/projects/6)
 
-## 7.2. Weekly Meetings
+## 7.2 Weekly Meetings
+Recorded on the [Weekly Meetings](https://github.com/Unbot2313/GeoRank/wiki/Weekly-Meetings)
+page. Each member answers what they did last week, what they will do this week, and
+whether there are any obstacles.
 
-## 7.3. Retrospective
+## 7.3 Retrospective
+### What should we continue doing
+
+- Splitting the requirements between members and working each one on its own branch
+  with a pull request, which keeps `main` always working.
+- Holding the weekly meeting, including the sessions with the monitors.
+
+### What should we start doing
+
+- Recording the weekly meetings right after they happen, instead of writing several
+  of them at once later.
+- Keep project managers updated on every update made within the program, even outside of meetings.
+
+### What should we stop doing
+
+- Not telling us internally about repository update times that could interfere with parallel work.
+- Uncoordinate the ways of making commits in the project.
+
+
 
 # 8. Sprint Review

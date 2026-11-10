@@ -98,6 +98,27 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 # 3. Usability analysis
 
 # 4. Repository
+**Repository:** https://github.com/Unbot2313/GeoRank
+
+All three team members have commits in the repository, and every commit message
+follows the Conventional Commits format (`feat:`, `fix:`, `chore:`, `docs:`)
+describing the change it introduces.
+
+| Member | GitHub |
+|---|---|
+| Tomas Ramirez Galeano | [@unbot2313](https://github.com/unbot2313) |
+| Miguel Angel Alzate Osorno | [@alzate4664](https://github.com/alzate4664) |
+| Alessandro Soccol Mejia | [@AlessandroSoccol](https://github.com/AlessandroSoccol) |
+
+**requirements.txt** — lists the 34 pinned packages required to run the project. It
+is generated from the lockfile, so the versions match the ones the team develops
+with.
+
+**README** — contains the instructions to run the project: prerequisites,
+cloning, installing dependencies, setting the environment variables, applying
+migrations, creating a superuser and starting the development server, with the
+command for each step.
+
 
 # 5. Executive Project Infographic
 

@@ -59,6 +59,15 @@
 
 ## 1.4. Deployment Validation
 
+* **Deployment URL:** http://100.56.142.4:8000/submit/
+
+* **Screenshots:**
+
+<img width="1000"  alt="p1" src="https://github.com/user-attachments/assets/141992c1-cedb-456e-b608-23c3104054a4" />
+<img width="1000" alt="p2" src="https://github.com/user-attachments/assets/411e1712-bb55-4b81-a720-0625586d57ee" />
+<img width="1000"  alt="p3" src="https://github.com/user-attachments/assets/6fbff779-dfd6-42fd-8971-5333347a9f5c" />
+<img width="1000" alt="p4" src="https://github.com/user-attachments/assets/97d34f00-86e1-4c23-b11a-38232ef0b558" />
+
 # 2. System design
 
 ## 2.1. Deployment View

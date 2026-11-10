@@ -59,7 +59,7 @@
 
 ## 1.4. Deployment Validation
 
-* **Deployment URL:** http://100.56.142.4:8000/submit/
+* **Deployment URL:** http://100.56.142.4:8000/login/
 
 * **Screenshots:**
 

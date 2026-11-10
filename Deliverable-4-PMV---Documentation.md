@@ -54,6 +54,36 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 
 # 6. Limitations and Future Work
 
+## Technical limitators
+
+* The system currently cannot handle high user traffic due to its database structure. If two different users attempt to perform an analysis simultaneously, errors are likely.
+
+* Because of the current request structure, where all actions are performed linearly, wait times tend to be quite long.
+
+* Currently, the design relies on the free API plans provided by AI vendors and their respective limitations. Therefore, the maximum number of requests a user can make depends on the total number of calls made.
+
+## Functional limitations
+
+* While the rankings tend to agree on fundamental aspects after analysis, they are not standardized and may generate two different scores for the same website.
+
+* Users are classified according to their company without administrative validation to determine whether a user currently belongs to a specific brand.
+
+* Although the program includes a "paid user" category that grants access to exclusive features such as unlimited analysis, this category is not accessible through the website.
+
+## Features that were planned but not completed.
+
+* As we mentioned previously, the premium mode, although it exists in practice, is not accessible within the program due to security concerns regarding payments and their validation. Although it serves as a function, it must be inserted directly into the database.
+
+## Future enhancements that could increase the value of the system
+
+* Payment for APIs that provide a greater range of capabilities to handle a higher volume of users.
+
+* Updating the current database model and pipeline structure to execute multiple requests simply and securely.
+
+* Validations and administrative roles within companies for access to reports.
+
+* Integrating the premium plan into the website so that the option is finally accessible and generates revenue.
+
 # 7. Project Management
 
 ## 7.1. Backlog

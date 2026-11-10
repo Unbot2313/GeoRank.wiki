@@ -13,7 +13,7 @@
 # 2. System design
 
 ## 2.1. Deployment View
-<img width="2532" height="972" alt="Untitled Diagram drawio(3)" src="https://github.com/user-attachments/assets/1b4129d5-4a17-4331-bafa-f588dcca0bc2" />
+<img width="1000" alt="Untitled Diagram drawio(3)" src="https://github.com/user-attachments/assets/1b4129d5-4a17-4331-bafa-f588dcca0bc2" />
 
 GeoRank runs as a single Django application on a Linux server. Client devices —
 desktop and mobile browsers — reach it over HTTP. The server itself talks over HTTP

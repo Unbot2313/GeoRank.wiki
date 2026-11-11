@@ -4,6 +4,17 @@
 
 ## 1.1. Product Vision Board Validation
 
+The [Product Vision Board](Product-Vision-Board) defined at the start of the project is compared
+below with the final product.
+
+| Element | Initial Definition | Achievement Level | Evidence |
+|---|---|---|---|
+| Vision | Make small businesses visible to the AI assistants their customers already ask. | Achieved | Any public website can be analyzed and gets an AI visibility, readability and citability score with recommendations to improve them (FR03–FR06, FR22–FR25). |
+| Target group | Small business owners who are already online and are not technical. | Achieved | Results and recommendations use plain language, the analysis takes the company's industry sector into account (PR04), and the pages explain how to enter data and read the scores (UR07). Usability requirements UR01–UR06 were validated. |
+| Needs | Understand why AI ignores them, diagnose their visibility, know what to fix and keep up with competitors. | Achieved | The three scores show the diagnosis, the prioritized recommendations say what to fix, and competitors can be registered and ranked against the user's site (FR11, FR26, up to 10 per user). |
+| Product | Online presence analysis, visibility scoring, actionable recommendations and progress tracking. | Achieved | Scraping and AI analysis with three models to choose from (FR31), analysis history (FR21), score history over time (FR27), PDF reports (FR12) and email notifications (FR17, FR29). |
+| Business Goals | Grow visibility in AI answers, make GEO accessible, level the field for small businesses and lead an emerging market. | Partially achieved | GEO is accessible: there is a free plan with 3 analyses per day (FR15) and the app is deployed on AWS. Not yet achieved: the paid plan cannot be bought from the website, and there are no real customers yet to measure growth in AI answers or market position. |
+
 ## 1.2. Data Analytics Requirement Validation
 
 ## 1.3. Project Requirements
@@ -131,6 +142,10 @@ command for each step.
 
 # 5. Executive Project Infographic
 
+<img width="1000" alt="GeoRank executive project infographic" src="https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/georank-infographic.png" />
+
+[Open the infographic at full size](https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/georank-infographic.png)
+
 # 6. Limitations and Future Work
 
 ## Technical limitators
@@ -195,3 +210,31 @@ whether there are any obstacles.
 
 
 # 8. Sprint Review
+
+The Sprint Review is presented in class: a pitch by one team member and a demo of the
+requirements developed in Sprint 4, using the deployed application.
+
+## 8.1 Pitch
+
+> Today more and more people ask ChatGPT, Gemini or Perplexity which business to choose, and
+> most small businesses don't know if these assistants can find them. GeoRank solves that. You
+> enter your website, choose the AI that will analyze it, and in less than a minute you get three
+> scores (AI visibility, readability and citability) and a prioritized list of what to change,
+> written for people who are not technical. You can compare yourself with your competitors,
+> follow your progress over time, download the report as a PDF and get it by email. We started
+> with one AI and a local prototype; today GeoRank works with three AI models and is deployed in
+> the cloud. Next, we want to open the paid plan and support more users at the same time.
+> GeoRank: visibility that drives growth.
+
+## 8.2 Demo of the Sprint 4 requirements
+
+| Requirement | What is shown in the demo | Presented by |
+|---|---|---|
+| FR31: Integration of different AIs | Analyze the same website with Gemini, GPT-OSS and Qwen, and show "Analyzed with" on the result and in the history. | Tomas |
+| UR07: Information to complete and understand the page | The guidance on the Analyze page and the "How to read your scores" box on the result. | Miguel |
+| FR32: Not found page | Open a URL that does not exist and show the custom page with the way back to the app. | Miguel |
+| Deployment | The application running on AWS and the report-ready email sent through n8n. | Alessandro |
+
+**Demo flow:** log in → analyze a website choosing an AI model → read the scores with the
+guidance box → open the history → compare with a competitor → download the PDF → show the email
+→ open a missing page.

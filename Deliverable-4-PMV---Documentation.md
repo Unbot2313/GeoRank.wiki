@@ -116,8 +116,6 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 ## 2.3. Data Model
 <img width="1000" alt="GeoRank data model" src="https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/data-model-sprint4.png" />
 
-Seven tables. `analysis_analysis` carries two foreign keys: `user_id` says who owns the run, and `competitor_id` — which is nullable — distinguishes the user's own sites from competitor sites. `accounts_company` groups users so that members of the same company can see each other's reports.
-
 **Change in Sprint 4:** `analysis_analysis` has a new column, `ai_model` (enum `gemini`, `gpt-oss`, `qwen`, default `gemini`), that stores which AI model performed each analysis (FR31). Analyses created before this sprint keep the default value `gemini`.
 
 | Relationship | Cardinality | Note |

@@ -4,6 +4,127 @@ Record of the team's weekly meetings. Each member answers the same three
 questions. Newest meeting first.
 
 ---
+## Meeting 15
+
+**Date:** 2026-11-05
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Tested the AI model selection on the deployed version and compared the scores that each model gives for the same website |
+| What are you going to do this week? | Prepare the executive infographic, the product vision validation and the Sprint Review for Deliverable 4 |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Built the custom not found page (FR32) and the guidance texts on the Analyze and result pages (UR07) |
+| What are you going to do this week? | Update the component diagram and complete the system design of Deliverable 4 |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Configured the server on AWS and checked that the application works from its public IP |
+| What are you going to do this week? | Connect the n8n workflows to the public IP of the server and start the Deliverable 4 page in the wiki |
+| Are there any obstacles? | The n8n email workflows still point to the local environment and have to be moved to the server |
+
+### Decisions
+
+- Split the sections of Deliverable 4 between the three members.
+- Use the deployed application for the Sprint Review demo.
+- Write down the limitations found when comparing the AI models (different scores for the same site) in the Limitations and Future Work section.
+
+---
+
+## Meeting 14 — Mentor session
+
+**Date:** 2026-10-29
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+Session held with the project mentors. The team showed the current state of GeoRank
+and discussed what the product still needs in order to scale as a business: opening a
+paid plan that users can actually buy, supporting many users analyzing at the same time,
+depending less on the limits of free AI APIs, validating that a user really belongs to a
+company, and getting feedback from real small business owners.
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Finished FR31: users can choose between Gemini, GPT-OSS and Qwen to run the analysis |
+| What are you going to do this week? | Test the AI models on the deployed version and apply the feedback from the mentors |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Designed the not found page and wrote the guidance texts that explain how to use the analysis |
+| What are you going to do this week? | Implement FR32 and UR07 |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Uploaded the application to AWS |
+| What are you going to do this week? | Finish the server configuration so the application can be reached from its public IP |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Keep the free plan for the PMV and document the paid plan as future work, since payments need secure validation.
+- Record in Deliverable 4 the technical limits to scale: SQLite, the synchronous analysis pipeline and the free AI API limits.
+- Propose administrative roles inside each company to validate which users can see its reports.
+- Look for real small business owners to try the product and give feedback.
+
+---
+
+## Meeting 13
+
+**Date:** 2026-10-22
+**Attendees:** Tomas Ramirez Galeano, Miguel Angel Alzate Osorno, Alessandro Soccol Mejia
+**Absent:** —
+
+### Tomas Ramirez Galeano
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Compared AI providers with a free tier and chose Groq, since one API key gives access to several models |
+| What are you going to do this week? | Implement FR31, the integration of different AI models into the analysis |
+| Are there any obstacles? | None |
+
+### Miguel Angel Alzate Osorno
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Reviewed the architecture section of Deliverable 3 and recorded the architecture part of the video |
+| What are you going to do this week? | Plan the not found page (FR32) and the guidance texts for the analysis (UR07) |
+| Are there any obstacles? | None |
+
+### Alessandro Soccol Mejia
+
+| Question | Answer |
+|---|---|
+| What did you do last week? | Finished the Deliverable 3 page and updated the README |
+| What are you going to do this week? | Prepare the deployment of the application on AWS |
+| Are there any obstacles? | None |
+
+### Decisions
+
+- Define the scope of Sprint 4: FR31, FR32, UR07 and the deployment of the application.
+- Use Groq to add the GPT-OSS and Qwen models next to Gemini.
+- Prepare the questions for the next session with the mentors.
+
+---
+
 ## Meeting 12
 
 **Date:** 2026-10-15

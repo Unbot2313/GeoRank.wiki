@@ -1,5 +1,15 @@
 # Deliverable 4: PMV + Documentation
 
+**Documentation snapshot:** 11 November 2026
+
+**Source revision reviewed:** [`c39aabb`](https://github.com/Unbot2313/GeoRank/commit/c39aabb1e9b4ef348d6be34cb46127824cfc5e6f)
+
+**Repository:** [github.com/Unbot2313/GeoRank](https://github.com/Unbot2313/GeoRank)
+
+This page documents the product and implementation available at the source
+revision above. Requirements marked as partial or pending are intentionally kept
+visible instead of being presented as completed.
+
 # 1. Validation of Product Vision and Course Requirements
 
 ## 1.1. Product Vision Board Validation
@@ -16,6 +26,25 @@ below with the final product.
 | Business Goals | Grow visibility in AI answers, make GEO accessible, level the field for small businesses and lead an emerging market. | Partially achieved | GEO is accessible: there is a free plan with 3 analyses per day (FR15) and the app is deployed on AWS. Not yet achieved: the paid plan cannot be bought from the website, and there are no real customers yet to measure growth in AI answers or market position. |
 
 ## 1.2. Data Analytics Requirement Validation
+
+The requirements specification does not define a separate product-analytics
+dashboard or a statistical experiment. GeoRank does store operational data for
+each analysis, but this is used for history and reporting rather than aggregated
+analytics. Therefore, this deliverable makes no unsupported claim about model
+accuracy or model superiority.
+
+| Observable data | Stored in | Use in the product | Validation status |
+|---|---|---|---|
+| Analysis status and error message | `Analysis.status`, `Analysis.error_message` | Distinguish pending, completed and failed analyses | Implemented and visible in history |
+| Three scores | `Score.visibility_score`, `readability_score`, `citability_score` | Results, PDF and score history | Implemented and visible in results |
+| Selected AI model | `Analysis.ai_model` | Identify which provider/model generated a result | Implemented and visible in results and history |
+| Historical scores | `Analysis.created_at` plus related `Score` | Track the same website over time | Implemented in score history |
+| Usage limit | `UserProfile.plan_type` and completed analyses | Enforce three successful free analyses per day | Implemented; no analytics dashboard |
+
+The project does not currently collect a labeled dataset, user conversion data, or
+ground-truth citations from AI assistants. A future evaluation should define a
+fixed website sample, prompts, a scoring rubric and comparison metrics before
+making claims about quality.
 
 ## 1.3. Project Requirements
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
@@ -54,7 +83,7 @@ below with the final product.
 | FR32 | Add a not found page | Yes | Sprint 4 | Alessandro, Miguel, Tomás |
 | PR01 | Data generated for each user | Yes | Sprint 1 | Alessandro |
 | PR02 | Limitation of three analysis per day | Yes | Sprint 1 | Alessandro |
-| PR03 | Enable features for users with a paid plan | Yes | Sprint 1 | Alessandro |
+| PR03 | Enable features for users with a paid plan | **Partial** | Sprint 1 | Alessandro |
 | PR04 | Specialized recommendations for each company | Yes | Sprint 2 | Alessandro |
 | PR05 | Restrictions on access to information for members not belonging to the company | Yes | Sprint 2 | Alessandro, Miguel, Tomás |
 | PR06 | Preservation of all reports produced | Yes | Sprint 1 | Tomás |
@@ -71,6 +100,12 @@ below with the final product.
 ## 1.4. Deployment Validation
 
 * **Deployment URL:** http://100.56.142.4:8000/login/
+* **Deployment target:** AWS Linux server.
+* **Protocol:** HTTP for the current academic demonstration. The URL must be
+  revalidated immediately before the presentation; this is not documented as a
+  production HTTPS deployment.
+* **Required external services:** Gemini API, Groq API for the alternative models,
+  and n8n for configured email notifications.
 
 * **Screenshots:**
 
@@ -79,15 +114,41 @@ below with the final product.
 <img width="1000"  alt="p3" src="https://github.com/user-attachments/assets/6fbff779-dfd6-42fd-8971-5333347a9f5c" />
 <img width="1000" alt="p4" src="https://github.com/user-attachments/assets/97d34f00-86e1-4c23-b11a-38232ef0b558" />
 
+The Sprint 4 demo should additionally show the selected AI model, the score
+guidance, the custom 404 page and the email/PDF flow because those behaviors are
+not all visible in the four screenshots.
+
+### Deployment configuration
+
+The following variables are required for a complete deployment. Values and secrets
+must be stored in the server environment, never in the wiki or in Git:
+
+| Variable | Purpose |
+|---|---|
+| `DJANGO_SECRET_KEY` | Django signing and session secret |
+| `DJANGO_DEBUG` | Must be `False` outside local development |
+| `DJANGO_ALLOWED_HOSTS` | Allowed server hostnames/IPs |
+| `GEMINI_API_KEY` | Gemini analysis provider |
+| `GROQ_API_KEY` | GPT-OSS and Qwen analysis provider |
+| `SITE_URL` | Base URL used in report and password-reset links |
+| `N8N_WEBHOOK_URL` | Password-reset workflow endpoint |
+| `N8N_ANALYSIS_WEBHOOK_URL` | Analysis-ready email/PDF workflow endpoint |
+| `N8N_WEBHOOK_SECRET` | Shared secret sent to n8n |
+
+When n8n is not configured, local development falls back to Django's configured
+email backend. The environment used for the demonstration must state which backend
+is active.
+
 # 2. System design
 
 ## 2.1. Deployment View
 <img width="1000" alt="Untitled Diagram drawio(3)" src="https://github.com/user-attachments/assets/1b4129d5-4a17-4331-bafa-f588dcca0bc2" />
 
 GeoRank runs as a single Django application on a Linux server. Client devices —
-desktop and mobile browsers — reach it over HTTP. The server itself talks over HTTP
-to two external endpoints: the customer website being analyzed, and the Gemini API. 
-GeoRank also uses an n8n workflow for sending automated emails, which connects from an external device.
+desktop and mobile browsers — reach it over HTTP in the current academic
+deployment. The server fetches the customer website, calls the selected AI
+provider, generates a PDF when requested, and calls n8n for configured email
+workflows.
 
 | Node | Technology | Version |
 |---|---|---|
@@ -96,7 +157,7 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 | | Python | 3.13.9 (requires 3.12 or higher) |
 | | uv | 0.9.11 |
 | | git | 2.43.0 |
-| Application | Django, with the `analysis` and `accounts` apps | 6.0.7 |
+| Application | Django with `analysis`, `accounts`, `reports` and `notifications` apps | 6.0.7 |
 | Libraries | beautifulsoup4 | 4.15.0 |
 | | requests | 2.34.2 |
 | | google-genai | 2.16.0 |
@@ -105,13 +166,48 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 | | pillow | 12.3.0 |
 | Database | SQLite | 3.50.4 |
 | External services | Analyzed customer website | — |
-| | Gemini API, model gemini-2.5-flash | — |
-| | Groq API, model gpt-oss-120 | — |
-| | Groq API, model qwen3.8-27b | — |
+| | Gemini API, code model alias `gemini-flash-latest` | — |
+| | Groq API, model `openai/gpt-oss-120b` | — |
+| | Groq API, model `qwen/qwen3.8-27b` | — |
 | | n8n (webhook workflows): analysis-ready report email and password reset email | — |
 
 
-## 2.2. Implementation View 
+## 2.2. Implementation View
+
+GeoRank uses Django's MVT structure with application services for the external
+providers. The request is synchronous: the user submits a URL, the scraper fetches
+and extracts the page, the selected provider returns structured JSON, and the
+pipeline stores the scores and recommendations before redirecting to the result.
+
+| Component | Responsibility | Main implementation |
+|---|---|---|
+| `analysis` | URL validation, scraping, AI analysis, history, score history, competitors and comparisons | `analysis/forms.py`, `analysis/views.py`, `analysis/services/` |
+| `accounts` | Registration, login, logout, profiles, company association, plans and password recovery | `accounts/forms.py`, `accounts/views.py`, `accounts/models.py` |
+| `reports` | Generate and download a completed analysis as PDF | `reports/services/pdf.py`, `reports/views.py` |
+| `notifications` | Send password-reset and analysis-ready events to n8n | `notifications/services/n8n.py` |
+| `georank` | Settings, URL routing, home redirect and custom 404 handler | `georank/settings.py`, `georank/urls.py` |
+
+### Analysis flow
+
+1. An authenticated user submits a normalized URL and selects Gemini, GPT-OSS or
+   Qwen.
+2. The view checks the free-plan limit for the user's own analyses.
+3. The pipeline creates a pending `Analysis` and calls the scraper.
+4. The selected provider returns three scores and recommendation lists.
+5. `Score` and `Recommendation` records are created and the analysis becomes
+   completed. Exceptions are stored as a failed analysis with an error message.
+6. A completed main-site analysis can trigger the analysis-ready email workflow;
+   competitor analyses do not send that notification.
+7. The result page exposes the scores, recommendations, PDF export, score history
+   and competitor comparison.
+
+### Access-control rule
+
+Reports are visible to the owner. If the owner belongs to a `Company`, other users
+in that same company can access the company's reports; users without a company only
+see their own reports. The editable `company_name` profile field does not itself
+grant company membership. Company membership currently requires database/admin
+assignment and has no self-service administrative workflow.
 
 ## 2.3. Data Model
 <img width="1000" alt="GeoRank data model" src="https://raw.githubusercontent.com/wiki/Unbot2313/GeoRank/data-model-sprint4.png" />
@@ -129,6 +225,27 @@ GeoRank also uses an n8n workflow for sending automated emails, which connects f
 | `recommendation` → `analysis` | N:1 | Priority 1-3 and category |
 
 # 3. Usability analysis
+
+The final implementation contains guidance on the Analyze page and a “How to read
+your scores” explanation on the result page. The following walkthrough validates
+the usability requirements against the implemented interface.
+
+| Task | Expected behavior | Evidence in the implementation | Status |
+|---|---|---|---|
+| Register and log in | A new user can create an account and authenticate | Account templates, forms and views | Implemented |
+| Submit a website | The user can enter a URL, select an AI model and receive validation feedback | Analyze form and result flow | Implemented |
+| Understand results | The three scores and their meaning are explained in plain language | Result guidance box and score labels | Implemented |
+| Find previous work | The user can open previous analyses and score history | History and score-history views | Implemented |
+| Compare competitors | The user can register competitors and see a ranking | Competitor and comparison views; maximum ten competitors per user | Implemented |
+| Export and receive a report | The user can download a PDF and, when configured, receive an email | Reports app and n8n/email integration | Implemented; deployment-dependent |
+| Recover an account | The user can request and complete a password reset | Django password-reset flow and email/n8n integration | Implemented; deployment-dependent |
+| Navigate a missing page | An unavailable route shows a custom 404 page with a route back to the app | `analysis/templates/404.html` and `handler404` | Implemented |
+
+No formal participant study, satisfaction survey or task-time dataset is stored in
+the repository. Consequently, UR06 should not be described as statistically
+validated. The current evidence is an implementation walkthrough; a future
+usability study should record participant profile, task completion, time, errors,
+assistance required and satisfaction score.
 
 # 4. Repository
 **Repository:** https://github.com/Unbot2313/GeoRank
@@ -152,6 +269,24 @@ cloning, installing dependencies, setting the environment variables, applying
 migrations, creating a superuser and starting the development server, with the
 command for each step.
 
+The repository also contains:
+
+| Artifact | Purpose |
+|---|---|
+| `uv.lock` and `requirements.txt` | Reproducible dependency installation |
+| `.env.example` | Environment-variable template; values must be reviewed before production use |
+| Django migrations | Database schema history |
+| `accounts/tests.py`, `analysis/tests.py`, `notifications/tests.py`, `georank/tests.py` | Automated checks for password recovery, access control, PDF export, notifications, multi-AI selection and the custom 404 page |
+| `reports/tests.py` | Reserved for report-specific tests; currently contains no independent test cases |
+
+The recommended local verification command is:
+
+```bash
+uv run python manage.py test
+```
+
+The final presentation should record the command result and the revision tested.
+
 
 # 5. Executive Project Infographic
 
@@ -167,7 +302,14 @@ command for each step.
 
 * Because of the current request structure, where all actions are performed linearly, wait times tend to be quite long.
 
+* The analysis pipeline is synchronous and does not use a background job queue.
+  Scraping and AI calls can therefore hold the web request open.
+
 * Currently, the design relies on the free API plans provided by AI vendors and their respective limitations. Therefore, the maximum number of requests a user can make depends on the total number of calls made.
+
+* The example deployment is exposed over HTTP and uses an IP address. HTTPS,
+  reverse-proxy configuration, process supervision, backups and monitoring are not
+  part of the documented academic deployment.
 
 ## Functional limitations
 
@@ -177,9 +319,18 @@ command for each step.
 
 * Although the program includes a "paid user" category that grants access to exclusive features such as unlimited analysis, this category is not accessible through the website.
 
+* AI-provider scores are heuristic outputs. They are not standardized measurements
+  and should not be interpreted as a guarantee that an assistant will recommend a
+  business.
+
 ## Features that were planned but not completed.
 
 * As we mentioned previously, the premium mode, although it exists in practice, is not accessible within the program due to security concerns regarding payments and their validation. Although it serves as a function, it must be inserted directly into the database.
+
+* The open issue [#91](https://github.com/Unbot2313/GeoRank/issues/91) duplicates
+  the completed FR32 issue [#90](https://github.com/Unbot2313/GeoRank/issues/90).
+  The backlog should be cleaned so that the final traceability table has one source
+  of truth for the custom 404 requirement.
 
 ## Future enhancements that could increase the value of the system
 

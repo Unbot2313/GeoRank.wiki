@@ -179,6 +179,9 @@ providers. The request is synchronous: the user submits a URL, the scraper fetch
 and extracts the page, the selected provider returns structured JSON, and the
 pipeline stores the scores and recommendations before redirecting to the result.
 
+<img width="1561" height="846" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/a6f5a7b5-afcf-47c8-9f4f-dd569456bb83" />
+
+
 | Component | Responsibility | Main implementation |
 |---|---|---|
 | `analysis` | URL validation, scraping, AI analysis, history, score history, competitors and comparisons | `analysis/forms.py`, `analysis/views.py`, `analysis/services/` |
